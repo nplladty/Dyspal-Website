@@ -60,3 +60,5 @@
   Cache-Control: public, max-age=31536000, immutable
 /assets/sora-bold-CHn4oUc-.woff2
   Cache-Control: public, max-age=31536000, immutable
+/stable/version.json
+  Cache-Control: no-store
