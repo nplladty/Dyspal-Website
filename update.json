@@ -8,8 +8,8 @@
   "mandatoryUpdate": false,
   "package": {
     "type": "exe",
-    "sizeBytes": 325120,
-    "sha256": "795bdbf2d148e9cfc0ac78f916380886e01490cbaa805af0718bb84db449edd7",
+    "sizeBytes": 437248,
+    "sha256": "68c348b5e58d15b54fd17acdc39277bbcae7038f13ce7660064a0da7b5d9f0c0",
     "directDownloadUrl": "https://github.com/nplladty/Dyspal/releases/download/v2.0.0/Dyspal.V2.exe"
   },
   "releaseNotes": {

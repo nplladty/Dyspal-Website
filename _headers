@@ -1,0 +1,62 @@
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-FSjD+1CBD3x1o5oHsQW50QiZzOdyVl+3sFKzdmeR9Tg=' 'sha256-ICk6HFtbayDqBejIPMjhbLvpmCsh4J3/MbtJhmnEW9E=' 'sha256-J6wBoqURIJ6DUlWClRMTu+jVRtJ6H5jH33RmiRPZCtY=' 'sha256-ev6Q/DkkMqxpTIIn1ybTqIGym+FsRu8M8hmRhdMNUis=' 'sha256-ihLtLLH59X+1n0zk3UZYCnRX6Wi41eooCzCfC+dNp+Q='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://formspree.io; form-action https://formspree.io; base-uri 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Strict-Transport-Security: max-age=31536000
+/assets/application-BsDTM8Ch.png
+  Cache-Control: public, max-age=31536000, immutable
+/assets/changelog-BuN-66Pt.css
+  Cache-Control: public, max-age=31536000, immutable
+/assets/galaxy-Cy7Gxd4A.js
+  Cache-Control: public, max-age=31536000, immutable
+/assets/galaxy-nZ3ZY0zW.css
+  Cache-Control: public, max-age=31536000, immutable
+/assets/id-BnwSk24I.js
+  Cache-Control: public, max-age=31536000, immutable
+/assets/index-B-H-UF9k.js
+  Cache-Control: public, max-age=31536000, immutable
+/assets/index-BIxyC4Av.css
+  Cache-Control: public, max-age=31536000, immutable
+/assets/index-BZglCC5P.css
+  Cache-Control: public, max-age=31536000, immutable
+/assets/index-C4AYkg90.js
+  Cache-Control: public, max-age=31536000, immutable
+/assets/index-CWIeZotb.css
+  Cache-Control: public, max-age=31536000, immutable
+/assets/index-CpjjJMIa.css
+  Cache-Control: public, max-age=31536000, immutable
+/assets/index-D2NuwDE0.js
+  Cache-Control: public, max-age=31536000, immutable
+/assets/index-RObn90ru.js
+  Cache-Control: public, max-age=31536000, immutable
+/assets/index-yiC_Vsk8.js
+  Cache-Control: public, max-age=31536000, immutable
+/assets/inter-bold-eOTZ9Tc0.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/assets/inter-medium-DR85cmsH.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/assets/inter-regular-DLJikvpq.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/assets/inter-semibold-x8NXINnG.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/assets/moon-1300-DXxiHFgi.webp
+  Cache-Control: public, max-age=31536000, immutable
+/assets/moon-2200-Ctb304Vp.webp
+  Cache-Control: public, max-age=31536000, immutable
+/assets/ms-store-en-C__3W_tF.svg
+  Cache-Control: public, max-age=31536000, immutable
+/assets/ms-store-icon-256-BtX9Yqnn.png
+  Cache-Control: public, max-age=31536000, immutable
+/assets/ms-store-id-Z9-fXdm1.svg
+  Cache-Control: public, max-age=31536000, immutable
+/assets/release-CH7YjtXp.js
+  Cache-Control: public, max-age=31536000, immutable
+/assets/release-Cmz_r99z.css
+  Cache-Control: public, max-age=31536000, immutable
+/assets/sienna-spiro-CP5pCmvX.jpg
+  Cache-Control: public, max-age=31536000, immutable
+/assets/sienna-spiro-hd-C7e7H89f.jpg
+  Cache-Control: public, max-age=31536000, immutable
+/assets/sora-bold-CHn4oUc-.woff2
+  Cache-Control: public, max-age=31536000, immutable
