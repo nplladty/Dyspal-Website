@@ -1,23 +1,37 @@
 {
   "schemaVersion": 1,
   "appName": "Dyspal",
-  "latestVersion": "2.0.0",
+  "latestVersion": "2.0.1",
   "channel": "stable",
-  "downloadUrl": "https://github.com/nplladty/Dyspal/releases/download/v2.0.0/Dyspal.V2.exe",
-  "releaseDate": "2026-11-24",
+  "downloadUrl": "https://github.com/nplladty/Dyspal/releases/download/v2.0.1/Dyspal_2.0.1_x64_Setup.exe",
+  "releaseDate": "2026-12-31",
   "mandatoryUpdate": false,
   "package": {
     "type": "exe",
-    "sizeBytes": 437248,
-    "sha256": "68c348b5e58d15b54fd17acdc39277bbcae7038f13ce7660064a0da7b5d9f0c0",
-    "directDownloadUrl": "https://github.com/nplladty/Dyspal/releases/download/v2.0.0/Dyspal.V2.exe"
+    "sizeBytes": 5705816,
+    "sha256": "4df92384cb5a20fcdaaf286b129aa3f084826b668c630656f6883566656b3ca1",
+    "directDownloadUrl": "https://github.com/nplladty/Dyspal/releases/download/v2.0.1/Dyspal_2.0.1_x64_Setup.exe"
   },
   "releaseNotes": {
     "en": [
-      "First official release of Dyspal."
+      "Weather — View weather information directly from your desktop capsule.",
+      "Quick Notes — Capture quick thoughts and tasks.",
+      "Drop Shelf — Keep files within easy reach.",
+      "Clipboard History — Access previously copied content when enabled.",
+      "DYSPAL is now available on Microsoft Store, with an alternative standalone Windows installer.",
+      "Microsoft Store: Managed installation and updates.",
+      "Windows Setup: Per-user installation with manual updates when a new version is available.",
+      "The previous 2.0.0 download may display version 2.0.1 inside the application. If you installed that earlier release, download and install this official release to ensure you have the latest build."
     ],
     "id": [
-      "Rilis resmi pertama Dyspal."
+      "Weather — Lihat informasi cuaca langsung dari kapsul desktop.",
+      "Quick Notes — Catat ide dan tugas dengan praktis.",
+      "Drop Shelf — Akses file dengan lebih mudah.",
+      "Clipboard History — Akses kembali konten yang sebelumnya disalin setelah fitur diaktifkan.",
+      "DYSPAL kini tersedia di Microsoft Store, dengan Windows Setup sebagai alternatif pemasangan.",
+      "Microsoft Store: Pemasangan dan pembaruan dikelola oleh Microsoft Store.",
+      "Windows Setup: Pemasangan untuk akun pengguna dengan pembaruan manual ketika versi baru tersedia.",
+      "Unduhan versi 2.0.0 sebelumnya dapat menampilkan versi 2.0.1 di dalam aplikasi. Jika Anda menggunakan rilis tersebut, unduh dan pasang rilis resmi terbaru ini untuk memastikan Anda menggunakan build terkini."
     ]
   }
 }
